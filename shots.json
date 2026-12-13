@@ -1,1 +1,1 @@
-[{"name":"1-cover.jpg","query":"?shot=cover&seed=1"},{"name":"2-play.jpg","query":"?shot=play&seed=1"},{"name":"3-fight.jpg","query":"?shot=fight&seed=1"},{"name":"4-shop.jpg","query":"?shot=shop&seed=1"}]
+{"game":"Golden Goliath — Hook the Sunfish King!","shots":[{"file":"screenshots/1-cover.jpg","url":"game/index.html?shot=cover"},{"file":"screenshots/2-cast.jpg","url":"game/index.html?shot=cast"},{"file":"screenshots/3-catch.jpg","url":"game/index.html?shot=catch"},{"file":"screenshots/4-shop.jpg","url":"game/index.html?shot=shop"}],"viewport":{"height":720,"width":1280}}
